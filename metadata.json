@@ -1,0 +1,6 @@
+{
+  "name": "ECU Tuner Pro",
+  "description": "Professional ECU Tuning, 2D/3D Map Editing, and Diagnostics console styled after classic custom-garage analog instruments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
